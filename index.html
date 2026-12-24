@@ -1,263 +1,550 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nature</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-      .carousel-item img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-}
-.img{
-  height: 150px;;
-}
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Explorers — Discover Mountains, Forests, Lakes &amp; Waterfalls</title>
+  <meta name="description"
+    content="Explore breathtaking mountains, calm lakes, lush forests, water lilies, waterfalls, and wildflower landscapes with Nature Explorers.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
-<body>
-      <nav class="navbar navbar-expand-lg bg-body-tertiary m-2 mt-4 mb-4 ">
-  <div class="container-fluid ">
-    
-    <a class="navbar-brand text-success fw-bold  fst-italic " >
-      <img src="nature.png" alt="Logo" width="100" height="70" class="d-inline-block align-text-center">
-      Nature
-    </a>
- 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarScroll">
-      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll " style="--bs-scroll-height: 100px; ">
-        <li class="nav-item">
-          <a class=" nav-link active text-success" aria-current="page" href="Nature.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link text-success" href="index.html">Blog</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link text-success" href="index.html">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link text-success" href="index.html">Contact</a>
-        </li>
-      
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-</nav>
 
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active" data-bs-interval="3000">
-      <img src="https://static.vecteezy.com/system/resources/previews/052/394/372/non_2x/a-river-flows-through-a-mountain-valley-with-snow-capped-peaks-photo.jpg" class="d-block  " alt="mountain">
-      <div class="carousel-caption d-none d-md-block">
-       <h5>Explore the Majestic Mountains</h5>
-       <p>Discover breathtaking mountain views, peaceful valleys, and the beauty of nature.</p>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg ne-navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 py-1" href="index.html">
+          <img src="nature.png" alt="Nature Explorers" width="78" height="52">
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+          data-bs-target="#primaryNavbar" aria-controls="primaryNavbar" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="explore.html">Explore</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <search>
+            <form class="d-flex gap-2 ne-search-form" data-nav-search action="explore.html" method="GET">
+              <label for="nav-search-home" class="visually-hidden">Search destinations</label>
+              <input id="nav-search-home" name="q" class="form-control" type="search"
+                placeholder="Search places..." autocomplete="off">
+              <button class="btn btn-outline-success" type="submit">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <span class="visually-hidden">Search</span>
+              </button>
+            </form>
+          </search>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Carousel -->
+    <section aria-label="Featured nature destinations">
+      <div id="heroCarousel" class="carousel slide carousel-fade ne-hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Slide 1: Majestic Mountains"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+            aria-label="Slide 2: Peaceful Lakes"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+            aria-label="Slide 3: Green Forests"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
+            aria-label="Slide 4: Refreshing Waterfalls"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="5000">
+            <img src="images/mountains.jpg" alt="Snow-capped mountain valley with a winding turquoise river at golden hour"
+              fetchpriority="high" width="1600" height="900">
+            <div class="ne-hero-overlay">
+              <div class="container">
+                <div class="ne-hero-copy">
+                  <span class="section-eyebrow section-eyebrow-light mb-3">
+                    <i class="bi bi-compass" aria-hidden="true"></i> Nature Explorers Guide
+                  </span>
+                  <h1 class="display-hero mb-3">Explore the Majestic Mountains</h1>
+                  <p class="mb-4">Discover breathtaking alpine views, quiet river valleys, and the timeless peace of wild places.</p>
+                  <div class="d-flex flex-wrap gap-3">
+                    <a href="explore.html" class="btn btn-nature btn-lg">
+                      Start Exploring <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                    </a>
+                    <a href="blog.html" class="btn btn-light-nature btn-lg">Read Stories</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="images/lake.jpg" alt="Calm alpine lake reflecting mountains and pine trees at sunrise"
+              fetchpriority="low" loading="lazy" width="1600" height="900">
+            <div class="ne-hero-overlay">
+              <div class="container">
+                <div class="ne-hero-copy">
+                  <span class="section-eyebrow section-eyebrow-light mb-3">
+                    <i class="bi bi-water" aria-hidden="true"></i> Mirror Waters
+                  </span>
+                  <h2 class="display-hero mb-3">Find Stillness by Alpine Lakes</h2>
+                  <p class="mb-4">Wake up to sunrise reflections, gentle ripples, and crisp morning air along untouched shorelines.</p>
+                  <a href="explore.html#lakes" class="btn btn-nature btn-lg">
+                    Discover Lakes <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="images/forest.jpg" alt="Ancient green pine forest lit by golden morning sunbeams"
+              fetchpriority="low" loading="lazy" width="1600" height="900">
+            <div class="ne-hero-overlay">
+              <div class="container">
+                <div class="ne-hero-copy">
+                  <span class="section-eyebrow section-eyebrow-light mb-3">
+                    <i class="bi bi-tree" aria-hidden="true"></i> Deep Woods
+                  </span>
+                  <h2 class="display-hero mb-3">Wander Beneath Evergreen Canopies</h2>
+                  <p class="mb-4">Step off the busy path and breathe in the scent of pine, moss, and sunlit forest trails.</p>
+                  <a href="explore.html#forests" class="btn btn-nature btn-lg">
+                    Explore Forests <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="images/waterfall.jpg" alt="Tiered waterfall cascading into a clear turquoise pool in a fern jungle"
+              fetchpriority="low" loading="lazy" width="1600" height="900">
+            <div class="ne-hero-overlay">
+              <div class="container">
+                <div class="ne-hero-copy">
+                  <span class="section-eyebrow section-eyebrow-light mb-3">
+                    <i class="bi bi-droplet" aria-hidden="true"></i> Hidden Cascades
+                  </span>
+                  <h2 class="display-hero mb-3">Chase Refreshing Waterfalls</h2>
+                  <p class="mb-4">Follow cool mist and rushing streams into lush green canyons made for slow afternoons.</p>
+                  <a href="explore.html#waterfalls" class="btn btn-nature btn-lg">
+                    See Waterfalls <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous slide</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next slide</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="ne-stats-strip py-4" aria-label="Community highlights">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="ne-stat-value">6</div>
+            <div class="ne-stat-label">Curated Ecosystems</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="ne-stat-value">40+</div>
+            <div class="ne-stat-label">Scenic Trail Guides</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="ne-stat-value">12k+</div>
+            <div class="ne-stat-label">Nature Explorers</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="ne-stat-value">100%</div>
+            <div class="ne-stat-label">Leave No Trace Ethos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Nature Card Grid -->
+    <section class="py-5 my-md-2" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 42rem;">
+          <span class="section-eyebrow mb-3">
+            <i class="bi bi-binoculars" aria-hidden="true"></i> Curated Wonders
+          </span>
+          <h2 id="explore-heading" class="section-title mb-3">Explore Nature</h2>
+          <p class="text-secondary fs-5 mb-0">
+            Discover something unforgettable in every landscape — from silent lily ponds to towering alpine ridges.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/mountains.jpg" alt="Snow-capped mountains and river valley"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Alpine</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Majestic Mountains</h3>
+                <p class="card-text text-secondary mb-4">
+                  Explore breathtaking mountain peaks, peaceful valleys, and sweeping high-altitude landscapes.
+                </p>
+                <a href="explore.html#mountains" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/water-lilies.jpg" alt="Pink and white water lilies floating on a calm pond"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Wetlands</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Beautiful Water Lilies</h3>
+                <p class="card-text text-secondary mb-4">
+                  Discover delicate water lilies blooming across clear, mirror-still ponds in soft morning light.
+                </p>
+                <a href="explore.html#water-lilies" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/forest.jpg" alt="Sunbeams shining through a lush green pine forest"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Woodlands</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Green Forests</h3>
+                <p class="card-text text-secondary mb-4">
+                  Walk through ancient shaded forests and experience crisp air, mossy trails, and quiet wildlife.
+                </p>
+                <a href="explore.html#forests" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/lake.jpg" alt="Peaceful alpine lake reflecting evergreen trees at dawn"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Waters</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Peaceful Lakes</h3>
+                <p class="card-text text-secondary mb-4">
+                  Enjoy calm lakes, crystal-clear reflections, and relaxing shoreline views at sunrise and dusk.
+                </p>
+                <a href="explore.html#lakes" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/waterfall.jpg" alt="Refreshing waterfall pouring into a turquoise pool"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Cascades</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Refreshing Waterfalls</h3>
+                <p class="card-text text-secondary mb-4">
+                  Experience the cool mist and rushing beauty of waterfalls tucked deep inside lush fern forests.
+                </p>
+                <a href="explore.html#waterfalls" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/landscape.jpg" alt="Sunlit meadow of colorful wildflowers and misty hills"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Meadows</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="ne-card-title mb-2">Beautiful Landscapes</h3>
+                <p class="card-text text-secondary mb-4">
+                  Take in rolling sunlit meadows, colorful wildflowers, and distant misty horizons at golden hour.
+                </p>
+                <a href="explore.html#landscapes" class="btn btn-nature mt-auto align-self-start">
+                  Explore Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Explore With Us -->
+    <section class="ne-surface-section py-5" aria-labelledby="why-heading">
+      <div class="container py-2">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="section-eyebrow mb-3">
+              <i class="bi bi-shield-check" aria-hidden="true"></i> Responsible Travel
+            </span>
+            <h2 id="why-heading" class="section-title mb-3">Thoughtful Guides for Curious Minds</h2>
+            <p class="text-secondary mb-4">
+              Nature Explorers brings together practical field notes, seasonal tips, and conservation-first habits so every trip leaves the landscape healthier than you found it.
+            </p>
+            <div class="d-grid gap-3 mb-4">
+              <div class="d-flex gap-3 align-items-start">
+                <span class="ne-icon-box" aria-hidden="true"><i class="bi bi-calendar-check"></i></span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Best-Season Planning</h3>
+                  <p class="text-secondary mb-0 small">Know when wildflowers peak, waterfalls run fullest, and alpine trails stay clear.</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3 align-items-start">
+                <span class="ne-icon-box ne-icon-box-blue" aria-hidden="true"><i class="bi bi-droplet-half"></i></span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Water &amp; Wildlife Respect</h3>
+                  <p class="text-secondary mb-0 small">Simple checklists for quiet observation, safe distances, and plastic-free hydration.</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3 align-items-start">
+                <span class="ne-icon-box" aria-hidden="true"><i class="bi bi-camera"></i></span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Storyteller Perspectives</h3>
+                  <p class="text-secondary mb-0 small">Read first-hand essays and photo guides in our growing Nature Blog.</p>
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-outline-nature">
+              Learn About Our Mission <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-lg-6">
+            <div class="rounded-4 overflow-hidden shadow">
+              <img src="images/trail.jpg" alt="Wooden boardwalk hiking trail winding through a sunlit green forest"
+                class="img-fluid w-100" style="aspect-ratio: 16/10; object-fit: cover;"
+                loading="lazy" width="1200" height="750">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest From the Blog -->
+    <section class="py-5" aria-labelledby="stories-heading">
+      <div class="container py-2">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow mb-2">
+              <i class="bi bi-journal-text" aria-hidden="true"></i> Field Journal
+            </span>
+            <h2 id="stories-heading" class="section-title mb-0">Latest Nature Stories</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline-nature">
+            View All Articles <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/forest.jpg" alt="Golden sunbeams inside a tall evergreen forest"
+                  loading="lazy" width="800" height="500">
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">Conservation &bull; 5 min read</div>
+                <h3 class="ne-card-title mb-2">Why Quiet Forests Heal Busy Minds</h3>
+                <p class="card-text text-secondary mb-3">A gentle guide to forest bathing, mindful walking, and noticing the small sounds under the canopy.</p>
+                <a href="blog.html#forest-calm" class="fw-semibold text-decoration-none mt-auto">
+                  Read Story <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/lake.jpg" alt="Morning reflection on a calm alpine lake"
+                  loading="lazy" width="800" height="500">
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">Photography &bull; 4 min read</div>
+                <h3 class="ne-card-title mb-2">Capturing Sunrise Reflections by the Lake</h3>
+                <p class="card-text text-secondary mb-3">Simple timing and composition habits for peaceful golden-hour photos with just a phone or camera.</p>
+                <a href="blog.html#sunrise-lakes" class="fw-semibold text-decoration-none mt-auto">
+                  Read Story <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/landscape.jpg" alt="Colorful wildflower meadow beneath misty hills"
+                  loading="lazy" width="800" height="500">
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">Travel Guide &bull; 6 min read</div>
+                <h3 class="ne-card-title mb-2">Packing Light for a Weekend Valley Hike</h3>
+                <p class="card-text text-secondary mb-3">Everything you truly need for comfort, safety, and zero-waste snacks on your next meadow walk.</p>
+                <a href="blog.html#packing-light" class="fw-semibold text-decoration-none mt-auto">
+                  Read Story <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start Exploring CTA Banner -->
+    <section class="pb-5 mb-2" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="ne-cta-banner shadow-sm">
+          <img src="images/mountains.jpg" alt="" loading="lazy" width="1600" height="900">
+          <div class="ne-cta-content p-4 p-md-5 text-center text-md-start">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                <h2 id="cta-heading" class="section-title mb-2">Start Exploring Today</h2>
+                <p class="mb-0 text-white-50 fs-5">
+                  Discover nature, create lasting memories, and receive seasonal trail notes once a month.
+                </p>
+              </div>
+              <div class="col-lg-5">
+                <form class="d-flex flex-column flex-sm-row gap-2" data-newsletter-form action="contact.html" method="POST">
+                  <label for="home-newsletter-email" class="visually-hidden">Email address</label>
+                  <input id="home-newsletter-email" name="email" type="email" autocomplete="email" required
+                    class="form-control form-control-lg rounded-pill px-4" placeholder="Enter your email">
+                  <button type="submit" class="btn btn-light-nature btn-lg text-nowrap">Join Us</button>
+                </form>
+                <p class="small text-white mt-2 mb-0" data-newsletter-status hidden role="status"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ne-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <a href="index.html" class="ne-footer-logo-wrap mb-3">
+            <img src="nature.png" alt="Nature Explorers" width="120" height="46" loading="lazy">
+          </a>
+          <p class="small mb-3 pe-lg-4">
+            Celebrating mountains, calm lakes, lush forests, waterfalls, and wildflower meadows — inspiring thoughtful adventures everywhere.
+          </p>
+          <div class="d-flex gap-2">
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on Instagram">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on YouTube">
+              <i class="bi bi-youtube" aria-hidden="true"></i>
+            </a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect via Email">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="ne-footer-heading mb-3">Pages</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Landscapes</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="explore.html#mountains">Majestic Mountains</a></li>
+            <li><a href="explore.html#water-lilies">Water Lilies</a></li>
+            <li><a href="explore.html#forests">Green Forests</a></li>
+            <li><a href="explore.html#lakes">Peaceful Lakes</a></li>
+            <li><a href="explore.html#waterfalls">Refreshing Waterfalls</a></li>
+            <li><a href="explore.html#landscapes">Wildflower Landscapes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Get in Touch</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Green Valley Trail Hub, India</li>
+            <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:hello@natureexplorers.example">hello@natureexplorers.example</a></li>
+            <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Mon – Sat, 9:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ne-footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 Nature Explorers. All rights reserved.</span>
+        <span>Crafted for curious travelers &amp; nature lovers.</span>
       </div>
     </div>
-    <div class="carousel-item" data-bs-interval="3000">
-      <img src="https://img.magnific.com/free-photo/cascade-boat-clean-china-natural-rural_1417-1356.jpg?semt=ais_hybrid&w=740&q=80" class="d-block w-100" alt="nature image">
-     
-    </div>
-    <div class="carousel-item " data-bs-interval="3000">
-      <img src="https://images.pexels.com/photos/3656989/pexels-photo-3656989.jpeg?h=1000&w=1500&fit=crop" class="d-block w-100" alt="tree">
-     
-    </div>
-     <div class="carousel-item" data-bs-interval="3000">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHMKou29b7ZmYiCu8xeXpxnSfmUuxxjsxLLn_r94YLxmJRlqao-2Q_bs1u&s=10" class="d-block w-100" alt="nature image">
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-
-<div class="p-4 fst-italic">
-  <center>
-  <h2> Explore Nature</h2>
-  <h5>Discover something beautiful in every place</h5>
-  </center>
-</div>
-
-<div class="container-fluid">
-    <div class="row g-4 justify-content-center p-3">
-
-       
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjZlQJfRVJnHNHtWgt4QxuLRhMpd1nxSe_X9aFhWDf0ZA_5nDJ0cwggM&s=10"
-                     class="card-img-top"
-                     alt="Mountains">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Majestic Mountains</h5>
-
-                    <p class="card-text">
-                        Explore breathtaking mountains, peaceful valleys and beautiful landscapes.
-                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-
-       
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJML5HONnC8P8la2otOBAq2kAbj5SEUMNkCBTJXsdmrQ&s=10"
-                     class="card-img-top h-75"
-                     alt="Nature">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Beautiful Water Lilies</h5>
-
-                    <p class="card-text">
-                        Discover beautiful water lilies floating peacefully on clear and calm waters.
-                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg01fqqa-ZlEsao06goHo94sRu_VRUWtQla6CtkX2s5g&s=10"
-                     class="card-img-top"
-                     alt="Forest">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Green Forests</h5>
-
-                    <p class="card-text">
-                        Walk through beautiful forests and experience fresh air and natural beauty.
-                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-
-       
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXCsW10nAjoXFTDiXZW7Y-fPj9YPUX0aDKyIj-R9lhYw&s=10"
-                     class="card-img-top"
-                     alt="Lake">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Peaceful Lakes</h5>
-
-                    <p class="card-text">
-                        Enjoy calm lakes, beautiful reflections and relaxing views of nature.
-                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-
-      
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGi_mLszNhTmcWUf93FrV5nx_wjas_xMYX9wqUIDel2Q&s=10"
-                     class="card-img-top"
-                     alt="Waterfall">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Refreshing Waterfalls</h5>
-
-                    <p class="card-text">
-                        Experience the refreshing beauty of waterfalls surrounded by lush green forests.
-                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-
-       
-        <div class="col-12 col-sm-10 col-md-6 col-lg-4">
-            <div class="card h-100">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGRbaoiS4BoTiCsumXWk8DgjzZW_eI_QeraRy9s5jcCg&s=10"
-                     class="card-img-top"
-                     alt="Flower">
-
-                <div class="card-body p-4">
-                    <h5 class="card-title">Beautiful Landscapes</h5>
-
-                    <p class="card-text">
-                      Enjoy breathtaking landscapes, colorful flowers and unforgettable natural views.                    </p>
-
-                    <button type="button" class="btn btn-success">
-                        Explore Now
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-    </div>
-</div>
-
-<footer>
-  <div class="container-fluid">
-    <div class="row position-relative">
-      <img class="img"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-2KiW0cyb2xYJpbi4Si_Cso5IRbLdhxj2-d9CWr6Eug&s=10" alt="nature">
-       <div class="position-absolute text-center p-4">
-        <h3><i>Start Exploring Today </i></h3>
-      <h5>Discover nature. Create beautiful memories</h5>
-       </div>
-    </div>
-
-  </div>
-</footer>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
+  <script src="js/main.js"></script>
 </body>
+
 </html>

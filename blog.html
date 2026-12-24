@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog &amp; Nature Stories — Nature Explorers</title>
+  <meta name="description"
+    content="Read thoughtful essays, trail packing checklists, photography guides, and conservation notes from Nature Explorers.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="blog">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg ne-navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 py-1" href="index.html">
+          <img src="nature.png" alt="Nature Explorers" width="78" height="52">
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+          data-bs-target="#primaryNavbar" aria-controls="primaryNavbar" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <search>
+            <form class="d-flex gap-2 ne-search-form" data-nav-search action="blog.html" method="GET">
+              <label for="nav-search-blog" class="visually-hidden">Search stories</label>
+              <input id="nav-search-blog" name="q" class="form-control" type="search"
+                placeholder="Search stories..." autocomplete="off">
+              <button class="btn btn-outline-success" type="submit">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <span class="visually-hidden">Search</span>
+              </button>
+            </form>
+          </search>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="ne-page-hero">
+      <img class="ne-page-hero-img" src="images/trail.jpg"
+        alt="Winding wooden boardwalk trail through a sunlit green forest"
+        fetchpriority="high" width="1600" height="900">
+      <div class="ne-page-hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="mb-3">
+          <ol class="breadcrumb ne-breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Blog</li>
+          </ol>
+        </nav>
+        <h1 class="display-page mb-2">Nature Stories &amp; Field Notes</h1>
+        <p class="fs-5 text-white-50 mb-0" style="max-width: 40rem;">
+          Essays, seasonal calendars, and practical advice from hikers, photographers, and conservationists.
+        </p>
+      </div>
+    </section>
+
+    <!-- Featured Story -->
+    <section class="py-5">
+      <div class="container">
+        <article class="ne-destination-card">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6">
+              <img src="images/mountains.jpg" alt="Snow-capped mountains overlooking a sunlit valley river"
+                class="ne-destination-media" width="1200" height="750">
+            </div>
+            <div class="col-lg-6 p-4 p-lg-5 d-flex flex-column justify-content-center">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                <span class="section-eyebrow"><i class="bi bi-star" aria-hidden="true"></i> Featured Essay</span>
+                <span class="small text-secondary">7 min read &bull; Dec 2026</span>
+              </div>
+              <h2 class="section-title mb-3">Slow Travel Through Quiet Alpine Valleys</h2>
+              <p class="text-secondary mb-4">
+                When we trade rushed viewpoints for unhurried mornings, the mountains reveal their softer details: drifting cloud shadows, cold river stones, and the steady rhythm of pine wind.
+              </p>
+              <button type="button" class="btn btn-nature align-self-start"
+                data-bs-toggle="modal" data-bs-target="#articleModal"
+                data-article-id="tpl-alpine-slow"
+                data-article-title="Slow Travel Through Quiet Alpine Valleys"
+                data-article-category="Featured Essay"
+                data-article-meta="By Aarav Mehta • Dec 2026 • 7 min read"
+                data-article-img="images/mountains.jpg"
+                data-article-alt="Snow-capped mountains overlooking a sunlit valley river">
+                Read Full Article <i class="bi bi-book ms-1" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="ne-surface-section py-4 border-top border-bottom" aria-label="Filter blog articles">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter stories by topic">
+              <button type="button" class="ne-filter-btn" data-filter-btn="all" aria-pressed="true">All Stories</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="conservation" aria-pressed="false">Conservation</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="photography" aria-pressed="false">Photography</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="guides" aria-pressed="false">Travel Guides</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <search>
+              <label for="blog-filter-search" class="visually-hidden">Filter blog articles</label>
+              <input id="blog-filter-search" data-page-search type="search" class="form-control rounded-pill px-3"
+                placeholder="Search by topic or keyword...">
+            </search>
+          </div>
+        </div>
+        <p class="small text-secondary mt-3 mb-0" data-filter-status role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Blog Articles Grid -->
+    <section class="py-5" aria-labelledby="blog-list-heading">
+      <div class="container">
+        <h2 id="blog-list-heading" class="section-title mb-4">All Articles</h2>
+
+        <div class="row g-4" data-filter-grid>
+          <div class="col-12 col-md-6 col-lg-4" id="forest-calm" data-category="conservation">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/forest.jpg" alt="Sunbeams inside a lush green pine forest"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Conservation</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">5 min read &bull; Dec 18, 2026</div>
+                <h3 class="ne-card-title mb-2">Why Quiet Forests Heal Busy Minds</h3>
+                <p class="card-text text-secondary mb-4">
+                  A gentle introduction to mindful forest walking and noticing small sounds beneath evergreen canopies.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-forest-calm"
+                  data-article-title="Why Quiet Forests Heal Busy Minds"
+                  data-article-category="Conservation"
+                  data-article-meta="By Meera Joshi • Dec 18, 2026 • 5 min read"
+                  data-article-img="images/forest.jpg"
+                  data-article-alt="Sunbeams inside a lush green pine forest">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4" id="sunrise-lakes" data-category="photography">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/lake.jpg" alt="Alpine lake reflecting snowy peaks at sunrise"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Photography</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">4 min read &bull; Dec 10, 2026</div>
+                <h3 class="ne-card-title mb-2">Capturing Sunrise Reflections by the Lake</h3>
+                <p class="card-text text-secondary mb-4">
+                  Practical framing, timing, and calm-water tips for crisp reflections on any phone or camera.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-sunrise-lakes"
+                  data-article-title="Capturing Sunrise Reflections by the Lake"
+                  data-article-category="Photography"
+                  data-article-meta="By Rohan Kulkarni • Dec 10, 2026 • 4 min read"
+                  data-article-img="images/lake.jpg"
+                  data-article-alt="Alpine lake reflecting snowy peaks at sunrise">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4" id="packing-light" data-category="guides">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/landscape.jpg" alt="Wildflower meadow stretching toward misty hills"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Travel Guides</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">6 min read &bull; Nov 28, 2026</div>
+                <h3 class="ne-card-title mb-2">Packing Light for a Weekend Valley Hike</h3>
+                <p class="card-text text-secondary mb-4">
+                  A minimal checklist covering breathable layers, reusable bottles, trail snacks, and simple safety gear.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-packing-light"
+                  data-article-title="Packing Light for a Weekend Valley Hike"
+                  data-article-category="Travel Guides"
+                  data-article-meta="By Ananya Verma • Nov 28, 2026 • 6 min read"
+                  data-article-img="images/landscape.jpg"
+                  data-article-alt="Wildflower meadow stretching toward misty hills">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4" id="wetland-wonders" data-category="conservation">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/water-lilies.jpg" alt="Pink and white water lilies floating in calm water"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Conservation</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">5 min read &bull; Nov 14, 2026</div>
+                <h3 class="ne-card-title mb-2">Protecting Delicate Lily Ponds &amp; Wetlands</h3>
+                <p class="card-text text-secondary mb-4">
+                  Why quiet wetlands filter freshwater, shelter birds, and deserve gentle boardwalks instead of footsteps.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-wetland-wonders"
+                  data-article-title="Protecting Delicate Lily Ponds &amp; Wetlands"
+                  data-article-category="Conservation"
+                  data-article-meta="By Meera Joshi • Nov 14, 2026 • 5 min read"
+                  data-article-img="images/water-lilies.jpg"
+                  data-article-alt="Pink and white water lilies floating in calm water">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4" id="waterfall-safety" data-category="guides">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/waterfall.jpg" alt="Tiered waterfall cascading into a clear turquoise pool"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Travel Guides</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">4 min read &bull; Oct 29, 2026</div>
+                <h3 class="ne-card-title mb-2">Smart Safety Habits Near Forest Waterfalls</h3>
+                <p class="card-text text-secondary mb-4">
+                  Choosing grippy footwear, checking upstream weather, and keeping electronics safe inside mist zones.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-waterfall-safety"
+                  data-article-title="Smart Safety Habits Near Forest Waterfalls"
+                  data-article-category="Travel Guides"
+                  data-article-meta="By Aarav Mehta • Oct 29, 2026 • 4 min read"
+                  data-article-img="images/waterfall.jpg"
+                  data-article-alt="Tiered waterfall cascading into a clear turquoise pool">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4" id="meadow-bloom" data-category="photography">
+            <article class="card ne-card h-100">
+              <div class="ne-card-media">
+                <img src="images/trail.jpg" alt="Boardwalk trail surrounded by sunlit green foliage"
+                  loading="lazy" width="800" height="500">
+                <span class="ne-badge-float">Photography</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="ne-card-meta mb-2">5 min read &bull; Oct 15, 2026</div>
+                <h3 class="ne-card-title mb-2">A Seasonal Calendar for Wildflower Blooms</h3>
+                <p class="card-text text-secondary mb-4">
+                  Plan your meadow walks for peak color and soft afternoon light without trampling fragile blossoms.
+                </p>
+                <button type="button" class="btn btn-outline-nature mt-auto align-self-start"
+                  data-bs-toggle="modal" data-bs-target="#articleModal"
+                  data-article-id="tpl-meadow-bloom"
+                  data-article-title="A Seasonal Calendar for Wildflower Blooms"
+                  data-article-category="Photography"
+                  data-article-meta="By Rohan Kulkarni • Oct 15, 2026 • 5 min read"
+                  data-article-img="images/trail.jpg"
+                  data-article-alt="Boardwalk trail surrounded by sunlit green foliage">
+                  Read Article
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center py-5" data-empty-state hidden>
+          <i class="bi bi-journal-x fs-1 text-success" aria-hidden="true"></i>
+          <h3 class="h4 mt-3 mb-2">No stories found</h3>
+          <p class="text-secondary mb-3">Try clearing your search keyword or selecting All Stories.</p>
+          <button type="button" class="btn btn-nature" data-reset-filters>Show All Stories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reusable Article Reader Modal -->
+    <div class="modal fade" id="articleModal" tabindex="-1" aria-labelledby="articleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable modal-dialog-centered">
+        <div class="modal-content rounded-4 overflow-hidden border-0 shadow-lg">
+          <div class="modal-header border-0 pb-2 px-4 pt-4">
+            <div>
+              <span class="section-eyebrow mb-2" data-modal-category>Story</span>
+              <h2 class="modal-title fs-3 font-display" id="articleModalLabel">Article Title</h2>
+              <p class="small text-secondary mb-0 mt-1" data-modal-meta></p>
+            </div>
+            <button type="button" class="btn-close align-self-start" data-bs-dismiss="modal" aria-label="Close article"></button>
+          </div>
+          <div class="modal-body px-4 pb-4">
+            <img src="" alt="" data-modal-img class="img-fluid rounded-3 w-100 mb-4"
+              style="aspect-ratio: 16/9; object-fit: cover;">
+            <div data-modal-body class="fs-6 text-secondary"></div>
+          </div>
+          <div class="modal-footer border-top bg-light px-4 py-3">
+            <a href="explore.html" class="btn btn-outline-nature me-auto">Explore Destinations</a>
+            <button type="button" class="btn btn-nature" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Templates -->
+    <template id="tpl-alpine-slow">
+      <p>Rushing from one famous viewpoint to the next makes it easy to miss why we came to the mountains in the first place. When you slow down and choose a single valley to spend the day in, the landscape shifts from a backdrop into a living story.</p>
+      <p>Start before sunrise while the river mist still hugs the gravel banks. Bring a warm drink, leave headphones tucked in your pack, and listen as wind moves through higher pine ridges minutes before you feel it below.</p>
+      <p>Give yourself an extra hour on the way back. Afternoon shadows reveal textures across granite slopes that flat midday light hides completely — and you will leave feeling restored rather than exhausted.</p>
+    </template>
+
+    <template id="tpl-forest-calm">
+      <p>Research and tradition agree on something hikers have felt for generations: time beneath green canopies lowers stress and sharpens focus. You do not need an intense summit hike to experience it.</p>
+      <p>Try a twenty-minute walk where your only goal is to notice five colors of green, three textures of bark, and two distant bird calls. Walk slowly, breathe deeply, and pause whenever sunlight breaks through the mist.</p>
+      <p>When we treat forests as quiet sanctuaries rather than fitness tracks, we notice how richly alive every fallen log and mossy boulder truly is.</p>
+    </template>
+
+    <template id="tpl-sunrise-lakes">
+      <p>Mirror-flat reflections usually last only thirty to forty minutes right after dawn, before daytime breezes ripple the lake surface. Arriving twenty minutes early lets you scout a clean foreground without disturbing the shoreline.</p>
+      <p>Lower your camera slightly closer to the pebbles to make the reflection fill half the frame. Let the horizon breathe, avoid over-editing natural blues and greens, and take a few moments simply to watch the sunrise without a screen.</p>
+    </template>
+
+    <template id="tpl-packing-light">
+      <p>A heavy backpack takes the joy out of even the prettiest meadow trail. For a comfortable weekend valley walk, focus on versatile layers: a breathable base, a light insulating jacket, and a compact rain shell.</p>
+      <p>Carry two reusable water bottles, simple energy snacks in washable pouches, a basic first-aid wrap, and a small trash bag so zero wrappers are left behind. Everything else can usually stay at home.</p>
+    </template>
+
+    <template id="tpl-wetland-wonders">
+      <p>Lily ponds and freshwater marshes are among the hardest-working ecosystems on Earth. They filter runoff, store seasonal rainfall, and provide nurseries for frogs, dragonflies, and migrating birds.</p>
+      <p>Staying on designated paths and boardwalks prevents soil compaction around delicate roots. Never pour leftover drinks into pond edges or toss coins into clear water — quiet admiration keeps these blooms healthy for decades.</p>
+    </template>
+
+    <template id="tpl-waterfall-safety">
+      <p>Mist makes waterfall trails wonderfully refreshing, yet it also turns smooth rocks unexpectedly slick. Shoes with reliable tread and steady handholds along steps go a long way toward a confident walk.</p>
+      <p>Always check upstream rainfall forecasts before descending into a canyon, keep phones inside a sealed pouch near spray zones, and respect safety barriers at ledge viewpoints.</p>
+    </template>
+
+    <template id="tpl-meadow-bloom">
+      <p>Wildflower meadows shift color week by week as early spring clover gives way to vibrant summer poppies and golden late-season grasses. Morning and late afternoon light keep petals glowing gently without harsh glare.</p>
+      <p>Step carefully along existing dirt tracks rather than crossing into flower beds for a close-up shot. Leaving every blossom intact ensures pollinators have food all season long.</p>
+    </template>
+  </main>
+
+  <footer class="ne-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <a href="index.html" class="ne-footer-logo-wrap mb-3">
+            <img src="nature.png" alt="Nature Explorers" width="120" height="46" loading="lazy">
+          </a>
+          <p class="small mb-3 pe-lg-4">
+            Celebrating mountains, calm lakes, lush forests, waterfalls, and wildflower meadows — inspiring thoughtful adventures everywhere.
+          </p>
+          <div class="d-flex gap-2">
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect via Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="ne-footer-heading mb-3">Pages</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Landscapes</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="explore.html#mountains">Majestic Mountains</a></li>
+            <li><a href="explore.html#water-lilies">Water Lilies</a></li>
+            <li><a href="explore.html#forests">Green Forests</a></li>
+            <li><a href="explore.html#lakes">Peaceful Lakes</a></li>
+            <li><a href="explore.html#waterfalls">Refreshing Waterfalls</a></li>
+            <li><a href="explore.html#landscapes">Wildflower Landscapes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Get in Touch</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Green Valley Trail Hub, India</li>
+            <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:hello@natureexplorers.example">hello@natureexplorers.example</a></li>
+            <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Mon – Sat, 9:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ne-footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 Nature Explorers. All rights reserved.</span>
+        <span>Crafted for curious travelers &amp; nature lovers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
