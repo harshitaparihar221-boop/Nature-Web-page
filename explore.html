@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Destinations — Nature Explorers</title>
+  <meta name="description"
+    content="Browse curated guides for mountains, water lilies, green forests, peaceful lakes, waterfalls, and wildflower landscapes.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="explore">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg ne-navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 py-1" href="index.html">
+          <img src="nature.png" alt="Nature Explorers" width="78" height="52">
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+          data-bs-target="#primaryNavbar" aria-controls="primaryNavbar" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="explore.html">Explore</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <search>
+            <form class="d-flex gap-2 ne-search-form" data-nav-search action="explore.html" method="GET">
+              <label for="nav-search-explore" class="visually-hidden">Search destinations</label>
+              <input id="nav-search-explore" name="q" class="form-control" type="search"
+                placeholder="Search places..." autocomplete="off">
+              <button class="btn btn-outline-success" type="submit">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <span class="visually-hidden">Search</span>
+              </button>
+            </form>
+          </search>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="ne-page-hero">
+      <img class="ne-page-hero-img" src="images/mountains.jpg"
+        alt="Panoramic mountain valley with snow-capped peaks and pine forests"
+        fetchpriority="high" width="1600" height="900">
+      <div class="ne-page-hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="mb-3">
+          <ol class="breadcrumb ne-breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Explore</li>
+          </ol>
+        </nav>
+        <h1 class="display-page mb-2">Explore Destinations</h1>
+        <p class="fs-5 text-white-50 mb-0" style="max-width: 40rem;">
+          Six remarkable landscapes with practical travel seasons, difficulty notes, and quiet tips for respectful exploration.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Controls -->
+    <section class="ne-surface-section py-4 border-bottom" aria-label="Filter destinations">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter by landscape type">
+              <button type="button" class="ne-filter-btn" data-filter-btn="all" aria-pressed="true">All</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="alpine" aria-pressed="false">Alpine</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="waters" aria-pressed="false">Waters &amp; Cascades</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="woodlands" aria-pressed="false">Woodlands</button>
+              <button type="button" class="ne-filter-btn" data-filter-btn="meadows" aria-pressed="false">Meadows</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <search>
+              <label for="explore-filter-search" class="visually-hidden">Filter destination list</label>
+              <input id="explore-filter-search" data-page-search type="search" class="form-control rounded-pill px-3"
+                placeholder="Filter by name, season, or vibe...">
+            </search>
+          </div>
+        </div>
+        <p class="small text-secondary mt-3 mb-0" data-filter-status role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Detailed Destinations List -->
+    <section class="py-5" aria-labelledby="explore-list-heading">
+      <div class="container">
+        <h2 id="explore-list-heading" class="visually-hidden">Destination Guides</h2>
+
+        <div class="d-grid gap-4" data-filter-grid>
+          <!-- 1. Mountains -->
+          <article id="mountains" class="ne-destination-card" data-category="alpine">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-lg-5">
+                <img src="images/mountains.jpg" alt="Snow-capped mountains rising above a winding turquoise river valley"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-triangle" aria-hidden="true"></i> Alpine</span>
+                  <span class="text-secondary small">High-altitude valleys &amp; ridges</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Majestic Mountains</h3>
+                <p class="text-secondary mb-4">
+                  Towering snow-dusted peaks carve dramatic skylines over evergreen river valleys. Start early for crisp visibility, pack an extra layer for changing winds, and pause at overlooks to watch golden hour move across the ridge.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">Apr – Oct</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Moderate</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Golden Hour</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Plan a Visit</a>
+                  <a href="blog.html#packing-light" class="btn btn-outline-nature">Packing Guide</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Water Lilies -->
+          <article id="water-lilies" class="ne-destination-card" data-category="waters">
+            <div class="row g-0 align-items-stretch flex-lg-row-reverse">
+              <div class="col-lg-5">
+                <img src="images/water-lilies.jpg" alt="Blooming pink and white water lilies floating on a misty pond"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-flower1" aria-hidden="true"></i> Wetlands</span>
+                  <span class="text-secondary small">Calm ponds &amp; botanical sanctuaries</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Beautiful Water Lilies</h3>
+                <p class="text-secondary mb-4">
+                  Early mornings bring out the softest colors across lily ponds, as dew collects on wide green pads and blooms open to the first rays of sun. Walk gently along boardwalks to keep delicate aquatic habitats undisturbed.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">Jun – Sep</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Easy Walk</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Morning Mist</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Ask for Tips</a>
+                  <a href="blog.html#wetland-wonders" class="btn btn-outline-nature">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Green Forests -->
+          <article id="forests" class="ne-destination-card" data-category="woodlands">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-lg-5">
+                <img src="images/forest.jpg" alt="Sunbeams streaming through an ancient pine and cedar forest"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-tree" aria-hidden="true"></i> Woodlands</span>
+                  <span class="text-secondary small">Shaded pine &amp; cedar canopies</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Green Forests</h3>
+                <p class="text-secondary mb-4">
+                  Step beneath towering evergreens where moss cushions every stone and sunlight filters down in warm shafts. Stay on marked trails to protect young ferns, and silence notifications to fully take in birdsong and rustling leaves.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">Year-Round</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Easy – Mod</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Midday Beams</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Join a Walk</a>
+                  <a href="blog.html#forest-calm" class="btn btn-outline-nature">Forest Bathing</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Peaceful Lakes -->
+          <article id="lakes" class="ne-destination-card" data-category="waters">
+            <div class="row g-0 align-items-stretch flex-lg-row-reverse">
+              <div class="col-lg-5">
+                <img src="images/lake.jpg" alt="Still alpine lake mirroring snow-dusted peaks and pine trees"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-water" aria-hidden="true"></i> Waters</span>
+                  <span class="text-secondary small">Mirror lakes &amp; quiet shorelines</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Peaceful Lakes</h3>
+                <p class="text-secondary mb-4">
+                  Arrive before the breeze picks up to witness mountains doubled perfectly in still glacial water. Bring a thermos, keep shorelines litter-free, and enjoy gentle paddling or a quiet picnic beside the pebbles.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">May – Nov</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Relaxed</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Sunrise Mirror</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Plan a Visit</a>
+                  <a href="blog.html#sunrise-lakes" class="btn btn-outline-nature">Photo Tips</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Refreshing Waterfalls -->
+          <article id="waterfalls" class="ne-destination-card" data-category="waters">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-lg-5">
+                <img src="images/waterfall.jpg" alt="Cascading waterfall tumbling into a clear turquoise jungle pool"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-droplet" aria-hidden="true"></i> Cascades</span>
+                  <span class="text-secondary small">Misty gorges &amp; turquoise pools</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Refreshing Waterfalls</h3>
+                <p class="text-secondary mb-4">
+                  After seasonal rains, woodland streams surge into dramatic multi-tiered falls surrounded by glistening ferns. Wear sturdy shoes with good grip on damp stone and carry a dry pouch for your phone or camera.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">Jul – Nov</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Moderate</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Afternoon Mist</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Safety Checklist</a>
+                  <a href="blog.html#waterfall-safety" class="btn btn-outline-nature">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Beautiful Landscapes -->
+          <article id="landscapes" class="ne-destination-card" data-category="meadows">
+            <div class="row g-0 align-items-stretch flex-lg-row-reverse">
+              <div class="col-lg-5">
+                <img src="images/landscape.jpg" alt="Rolling meadow of colorful wildflowers overlooking misty hills"
+                  class="ne-destination-media" loading="lazy" width="1200" height="750">
+              </div>
+              <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="section-eyebrow"><i class="bi bi-brightness-high" aria-hidden="true"></i> Meadows</span>
+                  <span class="text-secondary small">Wildflower fields &amp; rolling hills</span>
+                </div>
+                <h3 class="section-title h2 mb-3">Beautiful Landscapes</h3>
+                <p class="text-secondary mb-4">
+                  Sweeping grasslands burst with seasonal wildflowers beneath soft blue ridges. Admire blossoms with your eyes and lens rather than picking them, so bees, butterflies, and future visitors can share the bloom.
+                </p>
+                <div class="row g-2 mb-4">
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Best Season</div>
+                      <div class="ne-fact-value">Mar – Jun</div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Trail Pace</div>
+                      <div class="ne-fact-value">Easy Walk</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-4">
+                    <div class="ne-fact-pill">
+                      <div class="ne-fact-label">Top Moment</div>
+                      <div class="ne-fact-value">Late Afternoon</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="contact.html" class="btn btn-nature">Suggest a Spot</a>
+                  <a href="blog.html#meadow-bloom" class="btn btn-outline-nature">Bloom Calendar</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div class="text-center py-5" data-empty-state hidden>
+          <i class="bi bi-compass fs-1 text-success" aria-hidden="true"></i>
+          <h3 class="h4 mt-3 mb-2">No destinations match your filter</h3>
+          <p class="text-secondary mb-3">Try a different keyword or view all six nature landscapes.</p>
+          <button type="button" class="btn btn-nature" data-reset-filters>Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Responsible Exploration Callout -->
+    <section class="ne-sand-section py-5" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="text-center mx-auto mb-4" style="max-width: 38rem;">
+          <h2 id="principles-heading" class="section-title mb-2">Leave No Trace Essentials</h2>
+          <p class="text-secondary mb-0">Four simple habits every Nature Explorer practices on the trail.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="card ne-card h-100 p-4 text-center">
+              <span class="ne-icon-box mx-auto mb-3" aria-hidden="true"><i class="bi bi-bag-check"></i></span>
+              <h3 class="h6 fw-bold mb-2">Pack It Out</h3>
+              <p class="small text-secondary mb-0">Bring home every wrapper, bottle cap, and fruit peel you carry in.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card ne-card h-100 p-4 text-center">
+              <span class="ne-icon-box ne-icon-box-blue mx-auto mb-3" aria-hidden="true"><i class="bi bi-signpost-split"></i></span>
+              <h3 class="h6 fw-bold mb-2">Stay on Trails</h3>
+              <p class="small text-secondary mb-0">Keep footsteps on marked paths so delicate wildflowers and moss thrive.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card ne-card h-100 p-4 text-center">
+              <span class="ne-icon-box mx-auto mb-3" aria-hidden="true"><i class="bi bi-volume-mute"></i></span>
+              <h3 class="h6 fw-bold mb-2">Keep It Quiet</h3>
+              <p class="small text-secondary mb-0">Skip loud speakers so wildlife and fellow hikers enjoy natural calm.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card ne-card h-100 p-4 text-center">
+              <span class="ne-icon-box ne-icon-box-blue mx-auto mb-3" aria-hidden="true"><i class="bi bi-heart"></i></span>
+              <h3 class="h6 fw-bold mb-2">Observe Kindly</h3>
+              <p class="small text-secondary mb-0">Take photos and memories — never feed wildlife or pick wild blooms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ne-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <a href="index.html" class="ne-footer-logo-wrap mb-3">
+            <img src="nature.png" alt="Nature Explorers" width="120" height="46" loading="lazy">
+          </a>
+          <p class="small mb-3 pe-lg-4">
+            Celebrating mountains, calm lakes, lush forests, waterfalls, and wildflower meadows — inspiring thoughtful adventures everywhere.
+          </p>
+          <div class="d-flex gap-2">
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a class="ne-social-link" href="contact.html" aria-label="Connect via Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="ne-footer-heading mb-3">Pages</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Landscapes</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="explore.html#mountains">Majestic Mountains</a></li>
+            <li><a href="explore.html#water-lilies">Water Lilies</a></li>
+            <li><a href="explore.html#forests">Green Forests</a></li>
+            <li><a href="explore.html#lakes">Peaceful Lakes</a></li>
+            <li><a href="explore.html#waterfalls">Refreshing Waterfalls</a></li>
+            <li><a href="explore.html#landscapes">Wildflower Landscapes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="ne-footer-heading mb-3">Get in Touch</h3>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Green Valley Trail Hub, India</li>
+            <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:hello@natureexplorers.example">hello@natureexplorers.example</a></li>
+            <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Mon – Sat, 9:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ne-footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 Nature Explorers. All rights reserved.</span>
+        <span>Crafted for curious travelers &amp; nature lovers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
