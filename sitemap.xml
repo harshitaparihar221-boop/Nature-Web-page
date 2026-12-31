@@ -3,24 +3,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc></loc>
+        <loc>https://harshitaparihar221-boop.github.io/Nature-Web-page/index.html<loc>
         <lastmod>2026-12-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://example.com/about.html</loc>
+        <loc>https://harshitaparihar221-boop.github.io/Nature-Web-page/explore.html</loc>
         <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://example.com/contact.html</loc>
+        <loc>https://harshitaparihar221-boop.github.io/Nature-Web-page/blog.html</loc>
         <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://harshitaparihar221-boop.github.io/Nature-Web-page/about.html</loc>
+        <lastmod>2026-12-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://harshitaparihar221-boop.github.io/Nature-Web-page/contact.html</loc>
+        <lastmod>2026-12-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
 </urlset>

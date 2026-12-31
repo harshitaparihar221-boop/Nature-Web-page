@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harshitaparihar221-boop.github.io/Nature-Web-page/sitemap.xml
